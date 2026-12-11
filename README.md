@@ -50,8 +50,6 @@ Independent developer. I build mobile apps, games and websites at **[Mobtive](ht
 | **vsMars**: Compare phones, laptops, GPUs and more | [versusmars.com](https://versusmars.com/) | [repo](https://github.com/BugraSozeri/versusmars.com) |
 | **SciHub101**: Science, AI and technology news, explained clearly | [scihub101.com](https://scihub101.com/) | [repo](https://github.com/BugraSozeri/scihub101.com) |
 | **Nerdeizleyeyim**: Film ve dizi nerede izlenir? | [nerdeizleyeyim.com](https://nerdeizleyeyim.com/) | [repo](https://github.com/BugraSozeri/nerdeizleyeyim.com) |
-| **bizimgündem**: Türkiye gündemi, abartısız özet | [bizimgundem.com](https://bizimgundem.com/) | [repo](https://github.com/BugraSozeri/bizimgundem.com) |
-| **komedi.lol**: Caps ve meme yap, komik testler ve anketler | [komedi.lol](https://komedi.lol/) | [repo](https://github.com/BugraSozeri/komedi.lol) |
 | **Apartman Portal**: Apartman ve site yönetim programı | [apartmanportal.com](https://apartmanportal.com/) | [repo](https://github.com/BugraSozeri/apartmanportal.com) |
 
 All apps: [mobtive.com/apps](https://mobtive.com/apps)
