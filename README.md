@@ -14,7 +14,6 @@ Independent developer. I build mobile apps, games and websites at **[Mobtive](ht
 |---|---|---|
 | **Homie: AI Home Design**: Redesign a room, exterior or staging from one photo with AI | [homedesign.lol](https://homedesign.lol/) | [repo](https://github.com/BugraSozeri/homedesign.lol) |
 | **Gootaku**: AI manga, comic and anime video creator | [gootaku.com](https://gootaku.com/) | [repo](https://github.com/BugraSozeri/gootaku.com) |
-| **Kitana: AI Photo & Video Maker**: Turn a photo into AI art, avatars, headshots or a short video | [photomaker.lol](https://photomaker.lol/) | [repo](https://github.com/BugraSozeri/photomaker.lol) |
 | **CartoonMakerAI**: Turn a prompt into a cartoon-style video | [cartoonmakerai.com](https://cartoonmakerai.com/) | [repo](https://github.com/BugraSozeri/cartoonmakerai.com) |
 | **MusicVivo**: AI song generator with vocals and lyrics | [musicvivo.com](https://musicvivo.com/) | [repo](https://github.com/BugraSozeri/musicvivo.com) |
 | **SimpleQuizMaker**: AI quiz generator from PDFs, images or text | [simplequizmaker.com](https://simplequizmaker.com/) | [repo](https://github.com/BugraSozeri/simplequizmaker.com) |
